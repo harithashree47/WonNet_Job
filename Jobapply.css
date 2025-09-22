@@ -1,0 +1,59 @@
+
+.top-box {
+  background-color: #2094f3ee;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 7px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+}
+
+.top-box h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+ text-align: justify; 
+}
+
+.main-job-det {
+  display: flex;
+  flex-direction: column;
+}
+
+.jobdet,.jobdet-text {
+  margin-left: 50px;
+  width: 350px;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border 0.3s ease;
+}
+
+.jobdet:focus,
+.jobdet-text:focus
+ {
+  border-color: #010e1c;
+  outline: none;
+  background-color:  #d3d4f8;
+}
+
+.jobdet-text {
+  min-height: 60px;
+  resize: vertical;
+}
+
+.job-buton {
+  background-color: #2563e6;
+  color: white;
+  width: 200px;
+  padding: 12px;
+  margin-left: 150px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.job-buton:hover {
+  background-color: #231ebe;
+}

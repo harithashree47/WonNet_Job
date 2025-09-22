@@ -1,0 +1,165 @@
+/* Main Background */
+.main-BOX {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: 'Poppins';
+}
+.icon-logo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  width: 80px;
+  color: #557ff5;
+  margin: 10px auto 15px;
+  font-size: 60px;
+}
+
+
+.main-BOX::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+  filter: blur(4px);
+}
+
+
+
+/* Login Card */
+.login-card {
+font-family: 'Poppins';
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 420px;
+  width: 100%;
+}
+
+/* Icons */
+.main-container .fas {
+  color: #557ff5;
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+/* Role Buttons */
+.role-theme {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.role-butn {
+  
+  border: none;
+  width: 100px;
+   color: #416af1;
+  padding: 10px 1px;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  font-size:medium;
+  
+  
+}
+
+.role-butn.selected {
+  font-weight: bold;
+  border-bottom:3px solid #416af1 ;
+  color: #416af1;
+}
+
+.role-butn:hover {
+  transform: scale(1.05);
+}
+
+/* Inputs */
+.user-box {
+  margin-top: 15px;
+  padding: 12px 20px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #eee;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border 0.3s ease, 
+  box-shadow 0.3s ease;
+}
+
+.user-box:focus {
+  box-shadow: 0 0 6px rgba(33, 147, 176, 0.4);
+}
+
+.main-container {
+  margin-top: 20px;
+}
+
+/* login btn */
+.siginbtn {
+  margin-top: 30px;
+  width: 100%;
+  padding: 12px;
+  color: white;
+  font-weight: 500;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #557ff5;
+  cursor: pointer;
+}
+
+.siginbtn:hover {
+  background: #698ef7;
+  transform: scale(1.02);
+}
+
+
+input:disabled,
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+
+@media (max-width: 500px) {
+  .login-card {
+    padding: 20px;
+  }
+
+  .typng-txt {
+    font-size: 22px;
+  }
+
+  .role-butn {
+    width: 110px;
+    font-size: 13px;
+  }
+
+  .user-box {
+    font-size: 13px;
+  }
+
+  .siginbtn {
+    font-size: 14px;
+  }
+}

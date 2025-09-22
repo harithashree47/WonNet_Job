@@ -1,0 +1,175 @@
+/* form input field cointainer */
+.myform{
+    margin-top: 30px;
+    margin-left: 30px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #2f7bf48b;
+    width: 95%;
+    border:1px solid rgb(228, 228, 235);
+    box-shadow: 2px 4px 12px rgba(0.2, 0, 0, 0.9);
+    height: 200px;
+
+}
+.form-box ,
+.form-box-text{
+    margin-top: 50px;
+    width: 150px;
+    border: 1px solid rgb(18, 18, 227);
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px 20px;
+    
+}
+.form-box:focus 
+.form-box-text:focus{
+    border-color: #010e1c;
+  outline: none;
+  background-color:  #d3d4f8;
+  
+}
+
+.add-btn{
+    border: none; 
+    margin-left: 92;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #1343f0;
+    color: white; 
+   }
+
+  /* after addiing the input field it will display down */
+
+  .card-heading-section{
+    text-align: center;
+  }
+  .card-section{
+    margin-left: 200px;
+    display: flex;
+    flex-direction: column;   
+    gap: 50px;                
+    padding: 40px 20px;
+    align-items: center;  
+  width: 80%;   
+  margin-left: 170px; 
+  }
+
+  .table1-box1child1 .fa-brands{
+    font-size: 40px;
+    color: #fff;
+    align-content: center;
+    padding: 10px;
+  }
+  .table1-box1child1 .fas {
+    font-size: 40px;
+    color: #fff;
+    align-content: center;
+    padding: 10px;
+  }
+
+  .aply-btn{
+    
+    margin-top: 200px;
+    margin-left: 20px;
+    width: 90px;
+    background-color: #0460c2; 
+     border: none; 
+     font-size: 18px;
+     padding: 6px 15px;
+   border-radius: 8px;
+    color: white; 
+    cursor: pointer;
+    transition: 'background-color 0.3s ease';
+}
+.aply-btn:hover{
+    background-color: #0056b3;
+}
+
+  .remove-btn{
+   
+    margin-left: 23px;
+    margin-top: 50px;
+    background-color: #75727c;
+    color: white; 
+    width: 90px;
+    padding: 6px 15px;
+    border-radius:5px;
+    margin-top: 30px;
+    font-size: 1rem;
+    border: none;
+}
+/*  */
+  
+  .table1{
+        margin-left: -30px;
+        width: 95%;
+         height: 150px;
+         background-color: white;
+         border-radius: 12px; 
+         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6); 
+        align-items: center;
+        justify-content: center; 
+        font-weight: 600
+  }
+  .table1-child1{
+    margin-top:-120px;
+  }
+
+  .table1-child2{
+
+    margin-top:-120px;
+    margin-left: 200px;
+    
+  }
+
+  .table1-child1   .fas{
+    font-size: 20px;
+    color: #7448ec;
+  }
+
+  .table1-child2   .fas{
+    font-size: 20px;
+    color: #7448ec;
+  }
+
+  
+  .table1box1{
+
+    margin-left: 150px;
+    margin-top: -190px;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+  }
+  .table1box2{
+  margin-left: -100px;
+    margin-top: 200px;
+  }
+
+  .descbox{
+    margin-top: -60px;
+    margin-left: -810px;
+    font-size: 16px;
+
+   
+  }
+  .table1-box1child1{
+    margin-top: 90px;
+    margin-left: 40px;
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+  }
+  .rembn{
+    position: absolute;
+    margin-left: 81%;
+    margin-top: -100px;
+  }
+  .form-box-text{
+    border: 1px solid black;
+
+  }
+  
+
+   

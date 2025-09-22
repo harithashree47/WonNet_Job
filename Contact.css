@@ -1,0 +1,74 @@
+.heading{
+    text-align: center;
+    font-size: 45px;
+  }
+  .contactsection{
+    text-align: center;
+    margin-top: 20px;
+
+  }
+  .message-box{
+    font-style: none;
+    width: 370px;
+    
+    font-size: 18px;
+    border: 1px solid blue;
+    border-radius: 10px;
+    margin-left: 20px;
+  }
+  .big-msg-box{
+    margin-left: 70px;
+    font-size: 300px;
+    color: rgb(136, 136, 237);
+  }
+  
+  
+  .formbox{
+    margin-top: 70px;
+  }
+  
+  .formboxchild {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  
+  
+  .formboxchild i {
+    font-size: 35px;
+    color: rgb(94, 89, 98);
+    margin-left: 30%;
+
+  }
+  
+  .formboxchild .contct-box {
+  
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid blue;
+    padding: 12px;
+    width: 350px;
+    font-size: 16px;
+  }
+  .formboxchild .snd-btn{
+  
+    font-size: 18px;
+    margin-top: 60px;
+    position: absolute;
+    margin-left: 42%;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #6e4c9e;
+    border: none;
+    color: white;
+    width: 200px;
+    text-align: center;
+    
+  }
+  .formboxchild .snd-btn:hover{
+    background-color: rgb(79, 49, 230);
+    color: white;
+  }
+  

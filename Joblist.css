@@ -1,0 +1,148 @@
+
+    
+
+
+.jobList-heading {
+    text-align: center;
+}
+
+.joblist-container {
+    width: 75%;
+    margin-left: 160px;
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    gap: 20px;
+    height: 180px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    font-weight: 600;
+}
+
+.joblist-container .fas {
+    font-size: 20px;
+    margin: 5px;
+    color: rgba(16, 38, 236, 0.87);
+}
+
+.job-tym-icons {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+.job-img {
+    margin-top: 30px;
+    height: 150px;
+    width: 150px;
+}
+
+.job-aply-btn {
+    background-color: rgba(16, 38, 236, 0.87);
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+    margin-left: 30px;
+    margin-top: 50px;
+    font-size: 1rem;
+    border: none;
+}
+
+.job-applysection {
+    margin-top: 20px;
+}
+
+@media screen and (min-width: 769px) {
+    .joblist-container {
+        width: 70%;
+        margin: 30px auto;
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: space-around;
+        gap: 20px;
+        height: 180px;
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+        font-weight: 600;
+        margin-top: 50px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .job-tym-icons {
+        display: block;
+    }
+
+    .joblist-container {
+        margin-left: 0;
+        padding: 0;
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .job-applysection {
+        flex-basis: 100%;
+    }
+
+@media screen and (max-width: 450px) {
+    .joblist-container {
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+        gap: 10px;
+        margin: 20px auto;
+        padding: 10px;
+        align-items: center;
+    }
+
+    .job-img {
+        height: 100px;
+        width: 100px;
+        margin-top: 10px;
+    }
+
+    .job-aply-btn {
+        margin-left: 0;
+        margin-top: 20px;
+        width: 100%;
+    }
+}
+
+}
+@media screen and (max-width: 420px) {
+    .joblist-container {
+        flex-direction: column;
+        width: 95%;
+        height: auto;
+        margin: 15px auto;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .job-img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .job-tym-icons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .job-aply-btn {
+        width: 100%;
+        margin: 10px 0;
+        font-size: 0.9rem;
+    }
+
+    .job-applysection {
+        text-align: center;
+    }
+}

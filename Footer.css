@@ -1,0 +1,71 @@
+.icon-container{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+}
+
+.emailbox{
+    height: 30px;
+    width:300px ;
+    margin-left: 40%;
+}
+.footer-main-box{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    flex-wrap: nowrap;
+    
+}
+.footer-box1{
+    height: 100px;
+    flex-basis: 20%;
+    margin: 10px;
+}
+.subscribe-btn{
+    color: white;
+    background-color: black;
+    border-radius: 5px;
+    padding: 9px;
+    margin: 3px;
+}
+.subscribe-msg{
+    text-align: center;
+    font-size: 24px;
+    
+}
+@media screen and (max-width:768px) {
+    .footer-main-box{
+        flex-wrap: wrap;
+    }
+    .footer-box1{
+        flex-basis: 40%;
+        margin-top: 60px;
+    }
+    .emailbox{
+        height: 30px;
+    }
+    .subscribe-btn{
+        padding: 7px;
+    }
+}
+
+@media screen  and (max-width:425px){
+ .heading{ 
+    font-size: 20px;
+} 
+.emailbox{
+    margin-left: 20%;
+
+}
+.footer-box1{
+    flex-basis: 100%;
+}
+.subscribe-btn{
+    margin-left: 5px;
+    padding: 7px;
+}
+.subscribe-msg{
+    font-size: 18px;
+} 
+}
+

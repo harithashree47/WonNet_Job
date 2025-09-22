@@ -1,0 +1,82 @@
+.scrch-maincontainer{
+     padding: 10px;
+}
+
+.srch-container{
+    width: 90%;
+    margin-left: 50px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    border: 2px solid blue; 
+    border-radius: 20px;
+}
+.srch-form{
+    padding: 70px;
+    gap: 15px;
+    display: flex;
+     flex-wrap: nowrap;
+
+}
+.srch-input{
+    height: 40px;
+    border-radius: 7px;
+    border: 1px solid blue;
+}
+.srch-input:hover{
+    border: 1px solid blue;
+}
+.srch-btn{
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 12px;
+    font-size: 18px;
+}
+@media screen and (max-width:1024px){
+    .srch-input{
+        width: 230px;
+    }    
+}
+@media screen and (min-width:1300px){
+    .srch-input{
+        width: 300px;
+    }    
+}
+@media screen and (max-width:768px) {
+    .srch-input{
+        width: 180px;
+    } 
+    
+}
+
+@media screen and (max-width:425px){
+    .srch-container{
+        padding: 0px;
+    }
+    .srch-form{
+        flex-wrap: wrap;
+    }
+    .srch-input{
+         width: 300px;
+        
+    }
+    .srch-btn{
+        margin-left: 32%;
+    }
+   
+}
+@media screen and (max-width:320px){
+    .scrch-maincontainer{
+        width: 100%;
+        margin-left: 20px;
+        padding: 20px;
+    }
+    .srch-container{
+        padding: 20px;
+    }
+
+
+    
+}
